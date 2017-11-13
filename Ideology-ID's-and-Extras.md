@@ -62,4 +62,5 @@ set_ruling_party (Ideology)
 Location of files: [If you ever want to look through them ;) ]
 
 Windows: Windows C: - Program Files (x86) - Steam - Steam Apps - Workshop - Content - 394360 - 1108975732  
-Mac: Application Support - Steam - Steam Apps - Workshop - Content - 394360 - 1108975732  
+
+Mac: Application Support - Steam - Steam Apps - Workshop - Content - 394360 - 1108975732   
