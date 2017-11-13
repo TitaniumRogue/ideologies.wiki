@@ -1,5 +1,6 @@
 # Ideology ID's
 
+  
 DEMOCRATIC:
 
 Social Liberal = social_liberal
@@ -21,6 +22,7 @@ Authoritarian Democracy = authoritarian_democracy
 Democratic Nationalist = democratic_nationalism
 
 
+  
 FAR-RIGHT:
 
 Fascist = fascism
@@ -32,6 +34,7 @@ Ultranationalist = nationalism
 Fascist Monarchy = fascist_monarchy
 
 
+  
 FAR-LEFT:
 
 Leninist = leninism
@@ -43,16 +46,18 @@ Moderate Communism = revisionism
 Anarcho-Communism = anarchism
 
 
-Neutral:
+  
+NEUTRAL:
 
 Despotist = authoritarian
 
-Monarchist: absolute_monarchy
+Monarchist = absolute_monarchy
 
-Theocracy: religious
+Theocracy = religious
 
-Stratocracy/Militarist: militarism
+Stratocracy/Militarist = militarism
 
+  
 Console Commands:
 
 add_party_popularity (Ideology) (Amount)
