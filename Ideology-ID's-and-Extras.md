@@ -1,9 +1,10 @@
 # Ideology ID's  
 
   
-DEMOCRATIC:
+DEMOCRATIC:  
 
-Social Liberal = social_liberal
+  
+Social Liberal = social_liberal  
 
 Market Liberal = market_liberal
 
