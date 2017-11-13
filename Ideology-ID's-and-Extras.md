@@ -19,11 +19,11 @@ Christian Democracy: christian_democracy
 
 Authoritarian Democracy = authoritarian_democracy
 
-Democratic Nationalist = democratic_nationalism  
-
+Democratic Nationalist = democratic_nationalism    
 
   
-FAR-RIGHT:
+  
+FAR-RIGHT:  
 
 Fascist = fascism
 
