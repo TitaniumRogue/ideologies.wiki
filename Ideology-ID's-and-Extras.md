@@ -1,4 +1,4 @@
-# Ideology ID's
+# Ideology ID's  
 
   
 DEMOCRATIC:
@@ -19,7 +19,7 @@ Christian Democracy: christian_democracy
 
 Authoritarian Democracy = authoritarian_democracy
 
-Democratic Nationalist = democratic_nationalism
+Democratic Nationalist = democratic_nationalism  
 
 
   
@@ -31,7 +31,7 @@ national socialist = national_socialism
 
 Ultranationalist = nationalism
 
-Fascist Monarchy = fascist_monarchy
+Fascist Monarchy = fascist_monarchy  
 
 
   
@@ -43,7 +43,7 @@ Stalinist = stalinism
 
 Moderate Communism = revisionism
 
-Anarcho-Communism = anarchism
+Anarcho-Communism = anarchism  
 
 
   
@@ -55,7 +55,7 @@ Monarchist = absolute_monarchy
 
 Theocracy = religious
 
-Stratocracy/Militarist = militarism
+Stratocracy/Militarist = militarism  
 
   
 Console Commands:
